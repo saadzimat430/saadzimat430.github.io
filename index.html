@@ -207,6 +207,9 @@
             border-radius: 6px;
             margin-bottom: 1.5rem;
             border: 1px solid rgba(59, 130, 246, 0.2);
+            max-width: 100%;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
         }
 
         h1 {
@@ -233,6 +236,8 @@
             max-width: 600px;
             margin-bottom: 3rem;
             line-height: 1.8;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
         }
 
         .cta-buttons {
@@ -561,6 +566,66 @@
             .btn {
                 text-align: center;
                 justify-content: center;
+            }
+
+            /* Fix text overflow on mobile */
+            .hero-tag {
+                font-size: 0.8rem;
+                padding: 0.4rem 0.8rem;
+                white-space: normal;
+                text-align: center;
+            }
+
+            .hero-description {
+                font-size: 1rem;
+            }
+
+            h1 {
+                word-wrap: break-word;
+                overflow-wrap: break-word;
+            }
+
+            .hero-subtitle {
+                word-wrap: break-word;
+                overflow-wrap: break-word;
+            }
+
+            /* Ensure proper padding on mobile */
+            .hero {
+                padding: 6rem 1.5rem 4rem;
+            }
+
+            section {
+                padding: 4rem 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-tag {
+                font-size: 0.75rem;
+                padding: 0.4rem 0.6rem;
+                max-width: calc(100vw - 3rem);
+                box-sizing: border-box;
+            }
+
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+
+            .hero-description {
+                font-size: 0.95rem;
+            }
+
+            .hero {
+                padding: 6rem 1rem 4rem;
+            }
+
+            section {
+                padding: 4rem 1rem;
             }
         }
 
