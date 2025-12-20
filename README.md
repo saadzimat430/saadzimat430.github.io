@@ -1,0 +1,204 @@
+# Saad Zimat - Portfolio Website
+
+A modern, responsive portfolio website showcasing my experience as a Senior Java Backend Engineer.
+
+## 🚀 Features
+
+- **Responsive Design** - Works perfectly on desktop, tablet, and mobile devices
+- **Modern Aesthetics** - Clean, technical design with animated gradients and smooth transitions
+- **Fast Loading** - Optimized single-page application with minimal dependencies
+- **SEO Friendly** - Proper meta tags and semantic HTML structure
+- **Easy to Update** - Simple HTML structure for quick content updates
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3 (with CSS Grid and Flexbox)
+- Vanilla JavaScript
+- Google Fonts (JetBrains Mono, Manrope)
+- GitHub Pages for hosting
+
+## 📦 Project Structure
+
+```
+.
+├── index.html                    # Main portfolio page
+├── cv_english.pdf                # Downloadable CV
+├── .github/workflows/deploy.yml  # GitHub Actions workflow
+└── README.md                     # This file
+```
+
+## 🚀 Deployment to GitHub Pages
+
+### Prerequisites
+
+1. A GitHub account
+2. Git installed on your machine
+
+### Step-by-Step Deployment
+
+1. **Create a new GitHub repository**
+   - Go to GitHub.com
+   - Click the "+" icon → "New repository"
+   - Name it: `your-username.github.io` (replace `your-username` with your actual GitHub username)
+   - Set visibility to "Public"
+   - **DO NOT** initialize with README, .gitignore, or license
+   - Click "Create repository"
+
+2. **Initialize and push your portfolio**
+   ```bash
+   # Navigate to your portfolio folder
+   cd /path/to/portfolio
+   
+   # Initialize git repository
+   git init
+   
+   # Add all files
+   git add .
+   
+   # Commit
+   git commit -m "Initial portfolio deployment"
+   
+   # Add remote (replace YOUR-USERNAME with your GitHub username)
+   git remote add origin https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io.git
+   
+   # Push to GitHub
+   git branch -M main
+   git push -u origin main
+   ```
+
+3. **Enable GitHub Pages**
+   - Go to your repository on GitHub
+   - Click "Settings" → "Pages" (in the left sidebar)
+   - Under "Build and deployment":
+     - Source: Select "GitHub Actions"
+   - The workflow will automatically deploy your site
+
+4. **Wait for deployment**
+   - Go to the "Actions" tab in your repository
+   - Wait for the workflow to complete (usually takes 1-2 minutes)
+   - Once the green checkmark appears, your site is live!
+
+5. **Visit your portfolio**
+   - Your site will be available at: `https://your-username.github.io`
+
+### Alternative: Use a Custom Repository Name
+
+If you want to use a different repository name (e.g., `portfolio`):
+
+1. Create repository named `portfolio` instead
+2. Your site will be available at: `https://your-username.github.io/portfolio`
+3. No changes needed to the configuration files
+
+## 🎨 Customization
+
+### Update Your Information
+
+Edit `index.html` to update:
+
+- **Contact Details** (email, phone, location)
+- **Experience** (add/modify timeline items)
+- **Skills** (update technology stacks)
+- **About Section** (modify your bio)
+
+### Change Colors
+
+Modify the CSS variables in the `<style>` section:
+
+```css
+:root {
+    --accent-primary: #3b82f6;    /* Primary accent color */
+    --accent-secondary: #10b981;  /* Secondary accent color */
+    --accent-tertiary: #f59e0b;   /* Tertiary accent color */
+    /* ... other variables */
+}
+```
+
+### Add New Sections
+
+Add new `<section>` elements following the existing pattern:
+
+```html
+<section id="projects">
+    <div class="container">
+        <div class="section-header fade-in">
+            <div class="section-tag">// My Work</div>
+            <h2>Projects</h2>
+            <p class="section-description">Recent work and side projects</p>
+        </div>
+        <!-- Your content here -->
+    </div>
+</section>
+```
+
+## 📝 Adding Your CV
+
+1. Generate your CV as a PDF
+2. Name it `cv_english.pdf`
+3. Place it in the root directory
+4. The "Download CV" button will automatically link to it
+
+## 🔧 Local Development
+
+To test your portfolio locally:
+
+1. **Simple HTTP Server (Python)**
+   ```bash
+   python -m http.server 8000
+   ```
+   Then visit: `http://localhost:8000`
+
+2. **Using Live Server (VS Code)**
+   - Install "Live Server" extension
+   - Right-click `index.html`
+   - Select "Open with Live Server"
+
+## 🌐 Custom Domain (Optional)
+
+To use your own domain with GitHub Pages:
+
+1. Go to Settings → Pages in your GitHub repository
+2. Under "Custom domain", enter your domain name
+3. Add the following DNS records at your domain provider:
+   - For apex domain (example.com):
+     - Four A records pointing to:
+       - 185.199.108.153
+       - 185.199.109.153
+       - 185.199.110.153
+       - 185.199.111.153
+   - For www subdomain (www.example.com):
+     - CNAME record pointing to: `your-username.github.io`
+4. Wait for DNS propagation (can take up to 24 hours)
+5. Enable "Enforce HTTPS" in GitHub Pages settings
+
+## 📱 Sections Overview
+
+1. **Hero Section** - Introduction with CTA buttons
+2. **Experience** - Timeline of professional experience
+3. **Skills** - Technology stack organized by category
+4. **Contact** - Contact information cards
+
+## 🎯 Performance Tips
+
+- The site uses web-safe fonts with Google Fonts fallback
+- All animations are CSS-based for optimal performance
+- No external dependencies or frameworks
+- Optimized for fast loading and smooth scrolling
+
+## 📄 License
+
+Feel free to use this template for your own portfolio. Attribution appreciated but not required.
+
+## 🤝 Contributing
+
+This is a personal portfolio, but feel free to fork and customize for your own use!
+
+## 📧 Contact
+
+- Email: saadzimat430@gmail.com
+- Phone: +33 750 707 851
+- Location: Paris, France
+
+---
+
+Built with ❤️ by Saad Zimat
