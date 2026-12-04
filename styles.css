@@ -567,7 +567,7 @@ footer {
 /* Responsive */
 @media (max-width: 768px) {
     html {
-        --nav-height: 6rem;
+        --nav-height: 6.5rem;
     }
 
     .site-nav {
@@ -669,6 +669,13 @@ footer {
 
     section {
         padding: 4rem 1rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .nav-links {
+        gap: 0.3rem;
+        font-size: 0.8125rem;
     }
 }
 
