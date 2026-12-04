@@ -3,8 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saad ZIMAT - Senior Java Backend Engineer</title>
-    
+    <title>Saad Zimat – Senior Java Backend Engineer</title>
+    <meta name="description" content="Saad Zimat is a senior Java backend engineer building microservices with Spring Boot, Kubernetes, and cloud technologies.">
+    <link rel="canonical" href="https://saadzimat430.github.io/">
+    <link rel="alternate" hreflang="en" href="https://saadzimat430.github.io/">
+    <link rel="alternate" hreflang="fr" href="https://saadzimat430.github.io/fr/">
+    <link rel="alternate" hreflang="x-default" href="https://saadzimat430.github.io/">
+
     <!-- Favicons -->
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
@@ -13,642 +18,25 @@
     <link rel="icon" type="image/png" sizes="512x512" href="favicon-512.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
-    
+
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg-primary: #0a0e17;
-            --bg-secondary: #111827;
-            --bg-tertiary: #1a202e;
-            --accent-primary: #3b82f6;
-            --accent-secondary: #10b981;
-            --accent-tertiary: #f59e0b;
-            --text-primary: #f3f4f6;
-            --text-secondary: #9ca3af;
-            --text-muted: #6b7280;
-            --border-color: #1f2937;
-            --code-bg: rgba(59, 130, 246, 0.1);
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Manrope', sans-serif;
-            background: var(--bg-primary);
-            color: var(--text-primary);
-            line-height: 1.7;
-            overflow-x: hidden;
-        }
-
-        /* Animated background grid */
-        body::before {
-            content: '';
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-image: 
-                linear-gradient(rgba(59, 130, 246, 0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(59, 130, 246, 0.03) 1px, transparent 1px);
-            background-size: 50px 50px;
-            z-index: -1;
-            animation: gridMove 20s linear infinite;
-        }
-
-        @keyframes gridMove {
-            0% { transform: translate(0, 0); }
-            100% { transform: translate(50px, 50px); }
-        }
-
-        /* Gradient orbs */
-        .orb {
-            position: fixed;
-            border-radius: 50%;
-            filter: blur(80px);
-            opacity: 0.15;
-            z-index: -1;
-            animation: float 20s infinite ease-in-out;
-        }
-
-        .orb-1 {
-            width: 500px;
-            height: 500px;
-            background: var(--accent-primary);
-            top: -200px;
-            right: -200px;
-            animation-delay: 0s;
-        }
-
-        .orb-2 {
-            width: 400px;
-            height: 400px;
-            background: var(--accent-secondary);
-            bottom: -150px;
-            left: -150px;
-            animation-delay: 7s;
-        }
-
-        @keyframes float {
-            0%, 100% { transform: translate(0, 0) scale(1); }
-            33% { transform: translate(30px, -30px) scale(1.1); }
-            66% { transform: translate(-20px, 20px) scale(0.9); }
-        }
-
-        /* Navigation */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            padding: 1.5rem 2rem;
-            background: rgba(10, 14, 23, 0.8);
-            backdrop-filter: blur(10px);
-            border-bottom: 1px solid var(--border-color);
-            z-index: 1000;
-            animation: slideDown 0.6s ease-out;
-        }
-
-        @keyframes slideDown {
-            from { transform: translateY(-100%); opacity: 0; }
-            to { transform: translateY(0); opacity: 1; }
-        }
-
-        nav .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: var(--accent-primary);
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2rem;
-            list-style: none;
-        }
-
-        .nav-links a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.3s ease;
-            position: relative;
-        }
-
-        .nav-links a::after {
-            content: '';
-            position: absolute;
-            bottom: -5px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background: var(--accent-primary);
-            transition: width 0.3s ease;
-        }
-
-        .nav-links a:hover {
-            color: var(--text-primary);
-        }
-
-        .nav-links a:hover::after {
-            width: 100%;
-        }
-
-        /* Hero Section */
-        .hero {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            padding: 6rem 2rem 4rem;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            width: 100%;
-        }
-
-        .hero-content {
-            animation: fadeInUp 0.8s ease-out 0.2s both;
-        }
-
-        @keyframes fadeInUp {
-            from { 
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .hero-tag {
-            display: inline-block;
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.9rem;
-            color: var(--accent-secondary);
-            background: var(--code-bg);
-            padding: 0.5rem 1rem;
-            border-radius: 6px;
-            margin-bottom: 1.5rem;
-            border: 1px solid rgba(59, 130, 246, 0.2);
-            max-width: 100%;
-            word-wrap: break-word;
-            overflow-wrap: break-word;
-        }
-
-        h1 {
-            font-size: clamp(2.5rem, 6vw, 4.5rem);
-            font-weight: 800;
-            margin-bottom: 1rem;
-            background: linear-gradient(135deg, var(--text-primary) 0%, var(--accent-primary) 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            line-height: 1.2;
-        }
-
-        .hero-subtitle {
-            font-size: clamp(1.2rem, 3vw, 1.8rem);
-            color: var(--text-secondary);
-            margin-bottom: 2rem;
-            font-weight: 500;
-        }
-
-        .hero-description {
-            font-size: 1.1rem;
-            color: var(--text-muted);
-            max-width: 600px;
-            margin-bottom: 3rem;
-            line-height: 1.8;
-            word-wrap: break-word;
-            overflow-wrap: break-word;
-        }
-
-        .cta-buttons {
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            padding: 1rem 2rem;
-            border-radius: 8px;
-            font-weight: 600;
-            text-decoration: none;
-            transition: all 0.3s ease;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            font-size: 1rem;
-        }
-
-        .btn-primary {
-            background: var(--accent-primary);
-            color: white;
-            border: 2px solid var(--accent-primary);
-        }
-
-        .btn-primary:hover {
-            background: transparent;
-            transform: translateY(-2px);
-            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
-        }
-
-        .btn-secondary {
-            background: transparent;
-            color: var(--text-primary);
-            border: 2px solid var(--border-color);
-        }
-
-        .btn-secondary:hover {
-            border-color: var(--accent-primary);
-            transform: translateY(-2px);
-        }
-
-        /* Section Styling */
-        section {
-            padding: 6rem 2rem;
-        }
-
-        .section-header {
-            margin-bottom: 4rem;
-            text-align: center;
-        }
-
-        .section-tag {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.9rem;
-            color: var(--accent-primary);
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            margin-bottom: 1rem;
-        }
-
-        h2 {
-            font-size: clamp(2rem, 4vw, 3rem);
-            font-weight: 800;
-            margin-bottom: 1rem;
-        }
-
-        .section-description {
-            color: var(--text-secondary);
-            max-width: 600px;
-            margin: 0 auto;
-            font-size: 1.1rem;
-        }
-
-        /* Experience Timeline */
-        .timeline {
-            position: relative;
-            max-width: 900px;
-            margin: 0 auto;
-        }
-
-        .timeline::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 0;
-            bottom: 0;
-            width: 2px;
-            background: linear-gradient(180deg, 
-                var(--accent-primary) 0%, 
-                var(--accent-secondary) 50%, 
-                var(--accent-tertiary) 100%);
-        }
-
-        .timeline-item {
-            position: relative;
-            padding-left: 3rem;
-            margin-bottom: 3rem;
-            opacity: 0;
-            animation: fadeInLeft 0.6s ease-out forwards;
-        }
-
-        .timeline-item:nth-child(1) { animation-delay: 0.1s; }
-        .timeline-item:nth-child(2) { animation-delay: 0.2s; }
-        .timeline-item:nth-child(3) { animation-delay: 0.3s; }
-        .timeline-item:nth-child(4) { animation-delay: 0.4s; }
-
-        @keyframes fadeInLeft {
-            from {
-                opacity: 0;
-                transform: translateX(-20px);
-            }
-            to {
-                opacity: 1;
-                transform: translateX(0);
-            }
-        }
-
-        .timeline-dot {
-            position: absolute;
-            left: -6px;
-            top: 8px;
-            width: 14px;
-            height: 14px;
-            border-radius: 50%;
-            background: var(--accent-primary);
-            border: 3px solid var(--bg-primary);
-            z-index: 1;
-        }
-
-        .timeline-content {
-            background: var(--bg-secondary);
-            padding: 2rem;
-            border-radius: 12px;
-            border: 1px solid var(--border-color);
-            transition: all 0.3s ease;
-        }
-
-        .timeline-content:hover {
-            border-color: var(--accent-primary);
-            transform: translateY(-5px);
-            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.2);
-        }
-
-        .timeline-date {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.85rem;
-            color: var(--accent-secondary);
-            margin-bottom: 0.5rem;
-        }
-
-        .timeline-title {
-            font-size: 1.3rem;
-            font-weight: 700;
-            margin-bottom: 0.5rem;
-            color: var(--text-primary);
-        }
-
-        .timeline-company {
-            color: var(--text-secondary);
-            margin-bottom: 1rem;
-        }
-
-        .timeline-description {
-            color: var(--text-muted);
-            margin-bottom: 1rem;
-            line-height: 1.7;
-        }
-
-        .tech-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-        }
-
-        .tech-tag {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.75rem;
-            background: var(--code-bg);
-            color: var(--accent-primary);
-            padding: 0.3rem 0.8rem;
-            border-radius: 4px;
-            border: 1px solid rgba(59, 130, 246, 0.2);
-        }
-
-        /* Skills Grid */
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2rem;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-
-        .skill-card {
-            background: var(--bg-secondary);
-            padding: 2rem;
-            border-radius: 12px;
-            border: 1px solid var(--border-color);
-            transition: all 0.3s ease;
-            opacity: 0;
-            animation: fadeInUp 0.6s ease-out forwards;
-        }
-
-        .skill-card:nth-child(1) { animation-delay: 0.1s; }
-        .skill-card:nth-child(2) { animation-delay: 0.2s; }
-        .skill-card:nth-child(3) { animation-delay: 0.3s; }
-        .skill-card:nth-child(4) { animation-delay: 0.4s; }
-
-        .skill-card:hover {
-            border-color: var(--accent-primary);
-            transform: translateY(-5px);
-            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.2);
-        }
-
-        .skill-icon {
-            width: 50px;
-            height: 50px;
-            background: var(--code-bg);
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .skill-title {
-            font-size: 1.2rem;
-            font-weight: 700;
-            margin-bottom: 1rem;
-        }
-
-        .skill-items {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-        }
-
-        .skill-item {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.85rem;
-            color: var(--text-secondary);
-            background: var(--bg-tertiary);
-            padding: 0.4rem 0.8rem;
-            border-radius: 4px;
-        }
-
-        /* Contact Section */
-        .contact-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            max-width: 900px;
-            margin: 2rem auto 0;
-        }
-
-        .contact-card {
-            background: var(--bg-secondary);
-            padding: 2rem;
-            border-radius: 12px;
-            border: 1px solid var(--border-color);
-            text-align: center;
-            transition: all 0.3s ease;
-            text-decoration: none;
-            color: inherit;
-            display: block;
-        }
-
-        .contact-card:hover {
-            border-color: var(--accent-primary);
-            transform: translateY(-5px);
-            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.2);
-        }
-
-        .contact-icon {
-            font-size: 2rem;
-            margin-bottom: 1rem;
-        }
-
-        .contact-title {
-            font-size: 1.1rem;
-            font-weight: 600;
-            margin-bottom: 0.5rem;
-            color: var(--text-primary);
-        }
-
-        .contact-detail {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-        }
-
-        /* Footer */
-        footer {
-            padding: 2rem;
-            text-align: center;
-            border-top: 1px solid var(--border-color);
-            color: var(--text-muted);
-            font-size: 0.9rem;
-        }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            nav .container {
-                flex-direction: column;
-                gap: 1rem;
-            }
-
-            .nav-links {
-                gap: 1rem;
-            }
-
-            .timeline::before {
-                left: 6px;
-            }
-
-            .timeline-item {
-                padding-left: 2.5rem;
-            }
-
-            .cta-buttons {
-                flex-direction: column;
-            }
-
-            .btn {
-                text-align: center;
-                justify-content: center;
-            }
-
-            /* Fix text overflow on mobile */
-            .hero-tag {
-                font-size: 0.8rem;
-                padding: 0.4rem 0.8rem;
-                white-space: normal;
-                text-align: center;
-            }
-
-            .hero-description {
-                font-size: 1rem;
-            }
-
-            h1 {
-                word-wrap: break-word;
-                overflow-wrap: break-word;
-            }
-
-            .hero-subtitle {
-                word-wrap: break-word;
-                overflow-wrap: break-word;
-            }
-
-            /* Ensure proper padding on mobile */
-            .hero {
-                padding: 6rem 1.5rem 4rem;
-            }
-
-            section {
-                padding: 4rem 1.5rem;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .hero-tag {
-                font-size: 0.75rem;
-                padding: 0.4rem 0.6rem;
-                max-width: calc(100vw - 3rem);
-                box-sizing: border-box;
-            }
-
-            h1 {
-                font-size: 2.5rem;
-            }
-
-            .hero-subtitle {
-                font-size: 1.2rem;
-            }
-
-            .hero-description {
-                font-size: 0.95rem;
-            }
-
-            .hero {
-                padding: 6rem 1rem 4rem;
-            }
-
-            section {
-                padding: 4rem 1rem;
-            }
-        }
-
-        /* Scroll animations */
-        .fade-in {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-        }
-
-        .fade-in.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="orb orb-1"></div>
     <div class="orb orb-2"></div>
 
-    <nav>
+    <nav class="site-nav" aria-label="Main navigation">
         <div class="container">
-            <div class="logo">&lt;SZ /&gt;</div>
+            <a class="logo" href="#about" aria-label="Saad Zimat, home">&lt;SZ /&gt;</a>
+            <ul class="language-switch" aria-label="Available languages">
+                <li><a href="./" lang="en" hreflang="en" aria-current="page">English</a></li>
+                <li><a href="fr/" lang="fr" hreflang="fr">Français</a></li>
+            </ul>
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
@@ -658,298 +46,229 @@
         </div>
     </nav>
 
-    <section class="hero" id="about">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-tag">// Available for new opportunities</div>
-                <h1>Saad Zimat</h1>
-                <div class="hero-subtitle">Senior Java Backend Engineer</div>
-                <p class="hero-description">
-                    With 5 years of experience building scalable microservices architectures using Spring Boot, Kubernetes, and cloud technologies. I deliver robust solutions across insurance, energy, banking, and finance sectors, consistently applying software craftsmanship principles.
-                </p>
-                <div class="cta-buttons">
-                    <a href="#contact" class="btn btn-primary">
-                        Get In Touch
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
+    <main id="main-content" tabindex="-1">
+        <section class="hero" id="about">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-tag">// Available for new opportunities</div>
+                    <h1>Saad Zimat</h1>
+                    <div class="hero-subtitle">Senior Java Backend Engineer</div>
+                    <p class="hero-description">
+                        I build scalable microservices with Spring Boot, Kubernetes, and cloud technologies. I have over five years of experience delivering software for the insurance, energy, banking, and finance sectors, with a focus on maintainable code and thorough testing.
+                    </p>
+                    <div class="cta-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            Get In Touch
+                            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <a href="cv_english.pdf" class="btn btn-secondary" hreflang="en" download>
+                            Download English CV
+                            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 3V13M10 13L6 9M10 13L14 9M3 17H17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <a href="cv_french.pdf" class="btn btn-secondary" hreflang="fr" download>
+                            French CV
+                            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 3V13M10 13L6 9M10 13L14 9M3 17H17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Experience</h2>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">March 2025 - Present</div>
+                            <h3 class="timeline-title">Backend Java Engineer</h3>
+                            <div class="timeline-company">Abeille Assurances · Paris</div>
+                            <p class="timeline-description">
+                                I lead development and optimization of a document management system for life insurance. I design microservices with Java 21 and Spring Boot 3 on Kubernetes, use Veracode for security checks, and maintain code quality through testing and code reviews.
+                            </p>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Java 8/17/21</span>
+                                <span class="tech-tag">Spring Boot</span>
+                                <span class="tech-tag">Kubernetes</span>
+                                <span class="tech-tag">Jenkins</span>
+                                <span class="tech-tag">Veracode</span>
+                                <span class="tech-tag">Oracle</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">September 2023 - February 2025</div>
+                            <h3 class="timeline-title">Backend Java Engineer</h3>
+                            <div class="timeline-company">Ekwateur · Paris</div>
+                            <p class="timeline-description">
+                                Designed and maintained microservices for a CRM platform serving the energy sector. Implemented event-driven architectures with RabbitMQ, optimized database operations with Spring Data, and deployed scalable solutions on AWS with Docker and Kubernetes.
+                            </p>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Java 17/21</span>
+                                <span class="tech-tag">Spring Boot</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                                <span class="tech-tag">RabbitMQ</span>
+                                <span class="tech-tag">AWS</span>
+                                <span class="tech-tag">Kubernetes</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">September 2022 - August 2023</div>
+                            <h3 class="timeline-title">Fullstack Java Angular Engineer</h3>
+                            <div class="timeline-company">Crédit Agricole CIB · Paris</div>
+                            <p class="timeline-description">
+                                Developed features for cash management and intraday limit management systems. Built backend services with Spring Boot 3 and a frontend with Angular, and verified their reliability with unit and functional tests.
+                            </p>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Java 17</span>
+                                <span class="tech-tag">Spring Boot</span>
+                                <span class="tech-tag">Angular 14</span>
+                                <span class="tech-tag">Oracle</span>
+                                <span class="tech-tag">Jenkins</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">September 2021 - August 2022</div>
+                            <h3 class="timeline-title">Fullstack Java Angular Engineer</h3>
+                            <div class="timeline-company">ATOZ Digital Solutions · Casablanca</div>
+                            <p class="timeline-description">
+                                Built a document management system for the finance sector. Developed full-stack features with Spring Boot and Angular, maintained high test coverage, and participated actively in agile ceremonies.
+                            </p>
+                            <div class="tech-tags">
+                                <span class="tech-tag">Java 11/17</span>
+                                <span class="tech-tag">Spring Boot</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                                <span class="tech-tag">Angular 11</span>
+                                <span class="tech-tag">AWS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Skills &amp; Technologies</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon" aria-hidden="true">☕</div>
+                        <h3 class="skill-title">Backend Development</h3>
+                        <div class="skill-items">
+                            <span class="skill-item">Java 8/17/21</span>
+                            <span class="skill-item">Spring Boot</span>
+                            <span class="skill-item">Hibernate/JPA</span>
+                            <span class="skill-item">Spring Batch</span>
+                            <span class="skill-item">Spring Security</span>
+                            <span class="skill-item">Unit and Integration Testing</span>
+                            <span class="skill-item">Design Patterns</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon" aria-hidden="true">🗄️</div>
+                        <h3 class="skill-title">Databases</h3>
+                        <div class="skill-items">
+                            <span class="skill-item">PostgreSQL</span>
+                            <span class="skill-item">Oracle</span>
+                            <span class="skill-item">MySQL</span>
+                            <span class="skill-item">MongoDB</span>
+                            <span class="skill-item">Redis</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon" aria-hidden="true">☁️</div>
+                            <h3 class="skill-title">DevOps &amp; Cloud</h3>
+                        <div class="skill-items">
+                            <span class="skill-item">Docker</span>
+                            <span class="skill-item">Kubernetes</span>
+                            <span class="skill-item">AWS</span>
+                            <span class="skill-item">GCP</span>
+                            <span class="skill-item">GitLab CI</span>
+                            <span class="skill-item">Jenkins</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon" aria-hidden="true">🔧</div>
+                            <h3 class="skill-title">Tools &amp; Messaging</h3>
+                        <div class="skill-items">
+                            <span class="skill-item">RabbitMQ</span>
+                            <span class="skill-item">Kafka</span>
+                            <span class="skill-item">REST API</span>
+                            <span class="skill-item">gRPC</span>
+                            <span class="skill-item">Maven</span>
+                            <span class="skill-item">SonarQube</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Get In Touch</h2>
+                </div>
+
+                <div class="contact-grid">
+                    <a href="mailto:saadzimat430@gmail.com" class="contact-card">
+                        <div class="contact-icon" aria-hidden="true">📧</div>
+                        <h3 class="contact-title">Email</h3>
+                        <p class="contact-detail">saadzimat430@gmail.com</p>
                     </a>
-                    <a href="cv_english.pdf" class="btn btn-secondary" download>
-                        Download CV (English version)
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M10 3V13M10 13L6 9M10 13L14 9M3 17H17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
+
+                    <a href="tel:+33750707851" class="contact-card">
+                        <div class="contact-icon" aria-hidden="true">📱</div>
+                        <h3 class="contact-title">Phone</h3>
+                        <p class="contact-detail">+33 750 707 851</p>
                     </a>
-                    <a href="cv_french.pdf" class="btn btn-secondary" download>
-                        Download CV (French version)
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M10 3V13M10 13L6 9M10 13L14 9M3 17H17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
+
+                    <a href="https://wa.me/33750707851" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <div class="contact-icon" aria-hidden="true">💬</div>
+                        <h3 class="contact-title">WhatsApp</h3>
+                        <p class="contact-detail">Chat on WhatsApp</p>
+                    </a>
+
+                    <a href="https://calendly.com/saadzimat430/discussion-with-sz" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <div class="contact-icon" aria-hidden="true">📅</div>
+                        <h3 class="contact-title">Calendly</h3>
+                        <p class="contact-detail">Schedule a meeting</p>
                     </a>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <section id="experience">
-        <div class="container">
-            <div class="section-header fade-in">
-                <div class="section-tag">// Professional Journey</div>
-                <h2>Experience</h2>
-                <p class="section-description">
-                    Over 5 years of hands-on experience delivering enterprise-grade Java solutions
-                </p>
-            </div>
-
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-date">March 2025 - Present</div>
-                        <h3 class="timeline-title">Backend Java Engineer</h3>
-                        <div class="timeline-company">Abeille Assurances · Paris</div>
-                        <p class="timeline-description">
-                            Leading development and optimization of life insurance document management system. Architecting microservices with Java 21 and Spring Boot 3 on Kubernetes, implementing security best practices with Veracode, and maintaining high code quality through comprehensive testing and code reviews.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tech-tag">Java 8/17/21</span>
-                            <span class="tech-tag">Spring Boot</span>
-                            <span class="tech-tag">Kubernetes</span>
-                            <span class="tech-tag">Jenkins</span>
-                            <span class="tech-tag">Veracode</span>
-                            <span class="tech-tag">Oracle</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-date">September 2023 - February 2025</div>
-                        <h3 class="timeline-title">Backend Java Engineer</h3>
-                        <div class="timeline-company">Ekwateur · Paris</div>
-                        <p class="timeline-description">
-                            Designed and maintained microservices for CRM platform serving the energy sector. Implemented event-driven architectures with RabbitMQ, optimized database operations with Spring Data, and deployed scalable solutions on AWS with Docker and Kubernetes.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tech-tag">Java 17/21</span>
-                            <span class="tech-tag">Spring Boot</span>
-                            <span class="tech-tag">PostgreSQL</span>
-                            <span class="tech-tag">RabbitMQ</span>
-                            <span class="tech-tag">AWS</span>
-                            <span class="tech-tag">Kubernetes</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-date">September 2022 - August 2023</div>
-                        <h3 class="timeline-title">Fullstack Java Angular Engineer</h3>
-                        <div class="timeline-company">Crédit Agricole CIB · Paris</div>
-                        <p class="timeline-description">
-                            Developed features for cash management and intraday limit management systems. Built robust backend services with Spring Boot 3 and modern Angular frontend, ensuring reliability through comprehensive unit and functional testing.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tech-tag">Java 17</span>
-                            <span class="tech-tag">Spring Boot</span>
-                            <span class="tech-tag">Angular 14</span>
-                            <span class="tech-tag">Oracle</span>
-                            <span class="tech-tag">Jenkins</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-date">September 2021 - August 2022</div>
-                        <h3 class="timeline-title">Fullstack Java Angular Engineer</h3>
-                        <div class="timeline-company">ATOZ Digital Solutions · Casablanca</div>
-                        <p class="timeline-description">
-                            Built document management system for finance sector. Developed full-stack features with Spring Boot and Angular, maintained high test coverage, and participated actively in agile ceremonies.
-                        </p>
-                        <div class="tech-tags">
-                            <span class="tech-tag">Java 11/17</span>
-                            <span class="tech-tag">Spring Boot</span>
-                            <span class="tech-tag">PostgreSQL</span>
-                            <span class="tech-tag">Angular 11</span>
-                            <span class="tech-tag">AWS</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="skills">
-        <div class="container">
-            <div class="section-header fade-in">
-                <div class="section-tag">// Technical Arsenal</div>
-                <h2>Skills & Technologies</h2>
-                <p class="section-description">
-                    Comprehensive expertise in modern backend development and cloud technologies
-                </p>
-            </div>
-
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <div class="skill-icon">☕</div>
-                    <h3 class="skill-title">Backend Development</h3>
-                    <div class="skill-items">
-                        <span class="skill-item">Java 8/17/21</span>
-                        <span class="skill-item">Spring Boot</span>
-                        <span class="skill-item">Hibernate/JPA</span>
-                        <span class="skill-item">Spring Batch</span>
-                        <span class="skill-item">Spring Security</span>
-                        <span class="skill-item">Unit and Integration Testing</span>
-                        <span class="skill-item">Design Patterns</span>
-                    </div>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-icon">🗄️</div>
-                    <h3 class="skill-title">Databases</h3>
-                    <div class="skill-items">
-                        <span class="skill-item">PostgreSQL</span>
-                        <span class="skill-item">Oracle</span>
-                        <span class="skill-item">MySQL</span>
-                        <span class="skill-item">MongoDB</span>
-                        <span class="skill-item">Redis</span>
-                    </div>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-icon">☁️</div>
-                    <h3 class="skill-title">DevOps & Cloud</h3>
-                    <div class="skill-items">
-                        <span class="skill-item">Docker</span>
-                        <span class="skill-item">Kubernetes</span>
-                        <span class="skill-item">AWS</span>
-                        <span class="skill-item">GCP</span>
-                        <span class="skill-item">GitLab CI</span>
-                        <span class="skill-item">Jenkins</span>
-                    </div>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-icon">🔧</div>
-                    <h3 class="skill-title">Tools & Messaging</h3>
-                    <div class="skill-items">
-                        <span class="skill-item">RabbitMQ</span>
-                        <span class="skill-item">Kafka</span>
-                        <span class="skill-item">REST API</span>
-                        <span class="skill-item">gRPC</span>
-                        <span class="skill-item">Maven</span>
-                        <span class="skill-item">SonarQube</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact">
-        <div class="container">
-            <div class="section-header fade-in">
-                <div class="section-tag">// Let's Connect</div>
-                <h2>Get In Touch</h2>
-                <p class="section-description">
-                    Open to new opportunities and collaborations
-                </p>
-            </div>
-
-            <div class="contact-grid">
-                <a href="mailto:saadzimat430@gmail.com" class="contact-card">
-                    <div class="contact-icon">📧</div>
-                    <h3 class="contact-title">Email</h3>
-                    <p class="contact-detail">saadzimat430@gmail.com</p>
-                </a>
-
-                <a href="tel:+33750707851" class="contact-card">
-                    <div class="contact-icon">📱</div>
-                    <h3 class="contact-title">Phone</h3>
-                    <p class="contact-detail">+33 750 707 851</p>
-                </a>
-
-                <a href="https://wa.me/33750707851" target="_blank" rel="noopener noreferrer" class="contact-card">
-                    <div class="contact-icon">💬</div>
-                    <h3 class="contact-title">WhatsApp</h3>
-                    <p class="contact-detail">Chat on WhatsApp</p>
-                </a>
-
-                <a href="https://calendly.com/saadzimat430/discussion-with-sz" target="_blank" rel="noopener noreferrer" class="contact-card">
-                    <div class="contact-icon">📅</div>
-                    <h3 class="contact-title">Calendly</h3>
-                    <p class="contact-detail">Schedule a meeting</p>
-                </a>
-
-                <!-- <div class="contact-card">
-                    <div class="contact-icon">📍</div>
-                    <h3 class="contact-title">Location</h3>
-                    <p class="contact-detail">Paris, France</p>
-                </div> -->
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <footer>
         <div class="container">
-            <p>&copy; 2025 Saad Zimat. Built with passion for clean code and robust solutions.</p>
+            <p>&copy; 2026 Saad Zimat.</p>
         </div>
     </footer>
-
-    <script>
-        // Smooth scrolling
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-
-        // Intersection Observer for fade-in animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -100px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                }
-            });
-        }, observerOptions);
-
-        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-
-        // Active navigation link
-        window.addEventListener('scroll', () => {
-            let current = '';
-            const sections = document.querySelectorAll('section');
-            
-            sections.forEach(section => {
-                const sectionTop = section.offsetTop;
-                const sectionHeight = section.clientHeight;
-                if (pageYOffset >= sectionTop - 200) {
-                    current = section.getAttribute('id');
-                }
-            });
-
-            document.querySelectorAll('.nav-links a').forEach(link => {
-                link.classList.remove('active');
-                if (link.getAttribute('href').slice(1) === current) {
-                    link.classList.add('active');
-                }
-            });
-        });
-    </script>
 </body>
 </html>

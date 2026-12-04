@@ -6,7 +6,8 @@ A modern, responsive portfolio website showcasing my experience as a Senior Java
 
 - **Responsive Design** - Works perfectly on desktop, tablet, and mobile devices
 - **Modern Aesthetics** - Clean, technical design with animated gradients and smooth transitions
-- **Fast Loading** - Optimized single-page application with minimal dependencies
+- **Bilingual portfolio** - English at `/` and French at `/fr/`, with a language switcher on both pages
+- **Fast Loading** - Static pages with a shared stylesheet
 - **SEO Friendly** - Proper meta tags and semantic HTML structure
 - **Easy to Update** - Simple HTML structure for quick content updates
 
@@ -14,7 +15,6 @@ A modern, responsive portfolio website showcasing my experience as a Senior Java
 
 - HTML5
 - CSS3 (with CSS Grid and Flexbox)
-- Vanilla JavaScript
 - Google Fonts (JetBrains Mono, Manrope)
 - GitHub Pages for hosting
 
@@ -22,8 +22,11 @@ A modern, responsive portfolio website showcasing my experience as a Senior Java
 
 ```
 .
-├── index.html                    # Main portfolio page
-├── cv_english.pdf                # Downloadable CV
+├── index.html                    # English portfolio
+├── fr/index.html                 # French portfolio
+├── styles.css                    # Shared styles
+├── cv_english.pdf                # English CV
+├── cv_french.pdf                 # French CV
 ├── .github/workflows/deploy.yml  # GitHub Actions workflow
 └── README.md                     # This file
 ```
@@ -94,7 +97,7 @@ If you want to use a different repository name (e.g., `portfolio`):
 
 ### Update Your Information
 
-Edit `index.html` to update:
+Edit `index.html` and `fr/index.html` together to update:
 
 - **Contact Details** (email, phone, location)
 - **Experience** (add/modify timeline items)
@@ -103,7 +106,7 @@ Edit `index.html` to update:
 
 ### Change Colors
 
-Modify the CSS variables in the `<style>` section:
+Modify the CSS variables in `styles.css`:
 
 ```css
 :root {
@@ -121,10 +124,8 @@ Add new `<section>` elements following the existing pattern:
 ```html
 <section id="projects">
     <div class="container">
-        <div class="section-header fade-in">
-            <div class="section-tag">// My Work</div>
+        <div class="section-header">
             <h2>Projects</h2>
-            <p class="section-description">Recent work and side projects</p>
         </div>
         <!-- Your content here -->
     </div>
@@ -134,9 +135,7 @@ Add new `<section>` elements following the existing pattern:
 ## 📝 Adding Your CV
 
 1. Generate your CV as a PDF
-2. Name it `cv_english.pdf`
-3. Place it in the root directory
-4. The "Download CV" button will automatically link to it
+2. Save the English version as `cv_english.pdf` and the French version as `cv_french.pdf` in the root directory
 
 ## 🔧 Local Development
 
@@ -146,7 +145,7 @@ To test your portfolio locally:
    ```bash
    python -m http.server 8000
    ```
-   Then visit: `http://localhost:8000`
+   Then visit `http://localhost:8000/` for English or `http://localhost:8000/fr/` for French.
 
 2. **Using Live Server (VS Code)**
    - Install "Live Server" extension
