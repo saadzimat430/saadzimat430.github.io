@@ -5,7 +5,7 @@ A modern, responsive portfolio website showcasing my experience as a Senior Java
 ## 🚀 Features
 
 - **Responsive Design** - Works perfectly on desktop, tablet, and mobile devices
-- **Modern Aesthetics** - Clean, technical design with animated gradients and smooth transitions
+- **Portfolio layout** - A current-role preview, chronological work history, grouped skills, and direct contact links
 - **Bilingual portfolio** - English at `/` and French at `/fr/`, with a language switcher on both pages
 - **Fast Loading** - Static pages with a shared stylesheet
 - **SEO Friendly** - Proper meta tags and semantic HTML structure
@@ -110,10 +110,10 @@ Modify the CSS variables in `styles.css`:
 
 ```css
 :root {
-    --accent-primary: #3b82f6;    /* Primary accent color */
-    --accent-secondary: #10b981;  /* Secondary accent color */
-    --accent-tertiary: #f59e0b;   /* Tertiary accent color */
-    /* ... other variables */
+    --bg-primary: #0a0e17;
+    --text-primary: #f3f6fd;
+    --accent-primary: #a4c7ff;
+    --accent-ink: #0c1930;
 }
 ```
 
@@ -122,11 +122,9 @@ Modify the CSS variables in `styles.css`:
 Add new `<section>` elements following the existing pattern:
 
 ```html
-<section id="projects">
-    <div class="container">
-        <div class="section-header">
-            <h2>Projects</h2>
-        </div>
+<section class="portfolio-section" id="projects" aria-labelledby="projects-title">
+    <div class="container section-layout">
+        <h2 id="projects-title">Projects</h2>
         <!-- Your content here -->
     </div>
 </section>
@@ -180,7 +178,7 @@ To use your own domain with GitHub Pages:
 ## 🎯 Performance Tips
 
 - The site uses web-safe fonts with Google Fonts fallback
-- All animations are CSS-based for optimal performance
+- Navigation and CV downloads work with JavaScript disabled
 - No external dependencies or frameworks
 - Optimized for fast loading and smooth scrolling
 
