@@ -7,6 +7,7 @@ A modern, responsive portfolio website showcasing my experience as a Senior Java
 - **Responsive Design** - Works perfectly on desktop, tablet, and mobile devices
 - **Portfolio layout** - A current-role preview, chronological work history, grouped skills, and direct contact links
 - **Bilingual portfolio** - English at `/` and French at `/fr/`, with a language switcher on both pages
+- **Theme switch** - Dark by default, with a light option that remembers your preference across languages
 - **Fast Loading** - Static pages with a shared stylesheet
 - **SEO Friendly** - Proper meta tags and semantic HTML structure
 - **Easy to Update** - Simple HTML structure for quick content updates
@@ -15,6 +16,7 @@ A modern, responsive portfolio website showcasing my experience as a Senior Java
 
 - HTML5
 - CSS3 (with CSS Grid and Flexbox)
+- Vanilla JavaScript for the theme switch
 - Google Fonts (JetBrains Mono, Manrope)
 - GitHub Pages for hosting
 
@@ -25,6 +27,7 @@ A modern, responsive portfolio website showcasing my experience as a Senior Java
 ├── index.html                    # English portfolio
 ├── fr/index.html                 # French portfolio
 ├── styles.css                    # Shared styles
+├── theme.js                      # Shared theme preference
 ├── cv_english.pdf                # English CV
 ├── cv_french.pdf                 # French CV
 ├── .github/workflows/deploy.yml  # GitHub Actions workflow

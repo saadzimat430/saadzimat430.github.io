@@ -24,7 +24,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&amp;family=Manrope:wght@400..800&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=4">
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -32,10 +33,23 @@
     <nav class="site-nav" aria-label="Main navigation">
         <div class="container">
             <a class="logo" href="#about" aria-label="Saad Zimat, home">&lt;SZ /&gt;</a>
-            <ul class="language-switch" aria-label="Available languages">
-                <li><a href="./" lang="en" hreflang="en" aria-current="page">English</a></li>
-                <li><a href="fr/" lang="fr" hreflang="fr">Français</a></li>
-            </ul>
+            <div class="nav-preferences">
+                <ul class="language-switch" aria-label="Available languages">
+                    <li><a href="./" lang="en" hreflang="en" aria-current="page">English</a></li>
+                    <li><a href="fr/" lang="fr" hreflang="fr">Français</a></li>
+                </ul>
+                <button class="theme-toggle" type="button" role="switch" aria-label="Dark mode" aria-checked="true" title="Dark mode" hidden>
+                    <span class="theme-track" aria-hidden="true">
+                        <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round">
+                            <circle cx="12" cy="12" r="4"/>
+                            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/>
+                        </svg>
+                        <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round">
+                            <path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z"/>
+                        </svg>
+                    </span>
+                </button>
+            </div>
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
