@@ -16,7 +16,7 @@
     function applyTheme(theme) {
         const isDark = theme !== "light";
         root.dataset.theme = isDark ? "dark" : "light";
-        themeColor.content = isDark ? darkThemeColor : "#f6f8fc";
+        themeColor.content = isDark ? darkThemeColor : "#ffffff";
         toggle?.setAttribute("aria-checked", String(isDark));
     }
 

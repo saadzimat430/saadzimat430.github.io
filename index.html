@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0a0e17">
+    <meta name="theme-color" content="#0c111b">
     <title>Saad Zimat – Senior Java Backend Engineer</title>
     <meta name="description" content="Saad Zimat is a senior Java backend engineer building microservices with Spring Boot, Kubernetes, and cloud technologies.">
     <link rel="canonical" href="https://saadzimat430.github.io/">
@@ -23,20 +23,21 @@
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&amp;family=Manrope:wght@400..800&amp;display=swap" rel="stylesheet">
-    <script src="theme.js"></script>
-    <link rel="stylesheet" href="styles.css?v=5">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&amp;family=Geist+Mono:wght@400..600&amp;display=swap" rel="stylesheet">
+    <script src="theme.js?v=2"></script>
+    <script src="site.js" defer></script>
+    <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
 
     <nav class="site-nav" aria-label="Main navigation">
         <div class="container">
-            <a class="logo" href="#about" aria-label="Saad Zimat, home">&lt;SZ /&gt;</a>
+            <a class="logo" href="#about" aria-label="Saad Zimat, home"><span class="logo-mark" aria-hidden="true">&lt;SZ&gt;</span> <span>Saad Zimat</span></a>
             <div class="nav-preferences">
                 <ul class="language-switch" aria-label="Available languages">
-                    <li><a href="./" lang="en" hreflang="en" aria-current="page">English</a></li>
-                    <li><a href="fr/" lang="fr" hreflang="fr">Français</a></li>
+                    <li><a href="./" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a></li>
+                    <li><a href="fr/" lang="fr" hreflang="fr" aria-label="Français">FR</a></li>
                 </ul>
                 <button class="theme-toggle" type="button" role="switch" aria-label="Dark mode" aria-checked="true" title="Dark mode" hidden>
                     <span class="theme-track" aria-hidden="true">
@@ -51,9 +52,9 @@
                 </button>
             </div>
             <ul class="nav-links">
-                <li><a href="#about">About</a></li>
+                <li><a href="#about">Home</a></li>
                 <li><a href="#experience">Experience</a></li>
-                <li><a href="#skills">Skills</a></li>
+                <li><a href="#skills">Expertise</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
@@ -63,18 +64,18 @@
         <section class="hero" id="about" aria-labelledby="name">
             <div class="container hero-layout">
                 <div class="hero-content">
+                    <p class="availability">Available for new opportunities</p>
                     <h1 id="name">Saad Zimat</h1>
                     <p class="hero-subtitle">Senior Java Backend Engineer</p>
                     <p class="hero-description">
-                        I build scalable microservices with Spring Boot, Kubernetes, and cloud technologies. I have over five years of experience delivering software for the insurance, energy, banking, and finance sectors, with a focus on maintainable code and thorough testing.
+                        I design and modernize business-critical applications with Java and Spring Boot, focusing on distributed architecture, performance, and code quality.
                     </p>
-                    <p class="availability">Available for new opportunities</p>
                     <div class="hero-actions">
                         <a href="cv_english.pdf" class="button button-primary" hreflang="en" download>
                             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none">
                                 <path d="M10 3v9m-3.5-3.5L10 12l3.5-3.5M4 15v2h12v-2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                             </svg>
-                            Download English CV
+                            Download CV
                         </a>
                         <a href="#contact" class="button">
                             Get in touch
@@ -82,33 +83,39 @@
                                 <path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                             </svg>
                         </a>
+                        <a href="https://github.com/saadzimat430" class="button">GitHub</a>
                         <a href="cv_french.pdf" class="alternate-cv" hreflang="fr" download>
                             French CV
                         </a>
                     </div>
+                    <p class="hero-facts"><strong>5+ years of experience</strong><span>Insurance · Energy · Banking · Finance</span></p>
                 </div>
 
                 <aside class="current-role" aria-labelledby="current-role-title">
-                    <div class="role-graphic" aria-hidden="true">
-                        <span class="role-lines"></span>
-                        <span class="role-mark">&lt;SZ /&gt;</span>
+                    <div class="role-header">
+                        <p id="current-role-title">Abeille Assurances</p>
+                        <span class="sector-badge">Insurance</span>
                     </div>
-                    <div class="role-summary">
-                        <h2 id="current-role-title">Current role</h2>
-                        <a href="#abeille" class="role-company">
-                            Abeille Assurances
+                    <div class="role-graphic">
+                        <p>Modernizing life insurance document management</p>
+                        <div class="role-pipeline">
+                            <div class="role-node"><strong>Pro*C</strong><span>Legacy components</span></div>
                             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none">
                                 <path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                             </svg>
-                        </a>
-                        <p>Paris · Since March 2025</p>
+                            <div class="role-node"><strong>REST APIs</strong><span>Java microservices</span></div>
+                        </div>
+                    </div>
+                    <div class="role-summary">
+                        <p>Java 25 · Spring Boot 4 · Kubernetes</p>
+                        <a href="#abeille" class="role-company">View the work <span aria-hidden="true">↓</span></a>
                     </div>
                 </aside>
             </div>
         </section>
 
         <section class="portfolio-section" id="experience" aria-labelledby="experience-title">
-            <div class="container section-layout">
+            <div class="container">
                 <h2 id="experience-title">Experience</h2>
                 <ol class="timeline" role="list">
                     <li class="timeline-item" id="abeille">
@@ -123,16 +130,21 @@
                                 Design, enhancement, and modernization of an electronic document management system for life insurance, built on Java 25 and Spring Boot 4 microservices deployed on Kubernetes.
                             </p>
                             <ul class="timeline-highlights">
-                                <li>Designed and developed microservices to meet performance, resilience, security, and scalability requirements.</li>
-                                <li>Modernized the technology stack by adopting Java 25 and Spring Boot 4.</li>
                                 <li>Led the technical migration of legacy Pro*C components to microservices exposing REST APIs.</li>
                                 <li>Refactored and modernized legacy batch jobs to improve robustness and maintainability.</li>
                                 <li>Implemented caching with Spring Cache and Caffeine to reduce response times and database load.</li>
-                                <li>Managed concurrency and transactional integrity, and used ShedLock to coordinate scheduled jobs across instances.</li>
                                 <li>Analyzed and remediated security vulnerabilities (CVEs) and defined measures to mitigate risk.</li>
-                                <li>Contributed to architectural decisions, technical trade-offs, and efforts to reduce technical debt.</li>
-                                <li>Maintained software quality through code reviews, automated tests, and continuous improvement of development practices.</li>
                             </ul>
+                            <details class="timeline-details">
+                                <summary>See more contributions</summary>
+                                <ul class="timeline-highlights">
+                                    <li>Designed and developed microservices to meet performance, resilience, security, and scalability requirements.</li>
+                                    <li>Modernized the technology stack by adopting Java 25 and Spring Boot 4.</li>
+                                    <li>Managed concurrency and transactional integrity, and used ShedLock to coordinate scheduled jobs across instances.</li>
+                                    <li>Contributed to architectural decisions, technical trade-offs, and efforts to reduce technical debt.</li>
+                                    <li>Maintained software quality through code reviews, automated tests, and continuous improvement of development practices.</li>
+                                </ul>
+                            </details>
                             <p class="timeline-description" id="abeille-stack"><strong>Tech stack</strong></p>
                             <ul class="tech-list" aria-labelledby="abeille-stack" role="list">
                                 <li>Java 8–25</li>
@@ -161,7 +173,7 @@
                             </div>
                             <p class="timeline-role">Backend Java Engineer · Paris</p>
                             <p class="timeline-description">
-                                Designed and maintained microservices for a CRM platform serving the energy sector. Implemented event-driven architectures with RabbitMQ, optimized database operations with Spring Data, and deployed scalable solutions on AWS with Docker and Kubernetes.
+                                Designed and maintained microservices for a CRM platform serving the energy sector. Implemented event-driven architectures with RabbitMQ, optimized database operations with Spring Data, and deployed scalable solutions on AWS with Docker and Kubernetes. I used TDD, integration testing, and pair programming.
                             </p>
                             <ul class="tech-list" aria-label="Technologies used" role="list">
                                 <li>Java 17/21</li>
@@ -217,35 +229,55 @@
             </div>
         </section>
 
-        <section class="portfolio-section" id="skills" aria-labelledby="skills-title">
-            <div class="container section-layout">
-                <h2 id="skills-title">Skills</h2>
+        <section class="portfolio-section expertise-section" id="skills" aria-labelledby="skills-title">
+            <div class="container">
+                <h2 id="skills-title">Expertise</h2>
                 <div class="skills-grid">
-                    <div class="skill-group">
-                        <h3>Backend Development</h3>
+                    <article class="skill-group">
+                        <h3>
+                            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h6v5H4zM14 14h6v5h-6zM10 7h7v7M7 10v7h7"/></svg>
+                            Architecture and SOLID
+                        </h3>
+                        <p>Keep business rules separate and make dependencies explicit so services are easier to test and evolve.</p>
+                        <ul class="skill-list" role="list">
+                            <li>SOLID</li>
+                            <li>Separation of concerns</li>
+                            <li>Design patterns</li>
+                            <li>Microservices</li>
+                            <li>REST APIs</li>
+                            <li>gRPC</li>
+                        </ul>
+                    </article>
+                    <article class="skill-group">
+                        <h3>
+                            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m3 12 3 3 6-7m0 7 2 2 7-9"/></svg>
+                            Software craftsmanship
+                        </h3>
+                        <p>Verify business behavior with tests and share technical decisions through code review.</p>
+                        <ul class="skill-list" role="list">
+                            <li>TDD</li>
+                            <li>JUnit</li>
+                            <li>Mockito</li>
+                            <li>Testcontainers</li>
+                            <li>Unit and integration tests</li>
+                            <li>Code reviews</li>
+                            <li>SonarQube</li>
+                        </ul>
+                    </article>
+                    <article class="skill-group">
+                        <h3>
+                            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="6" rx="1"/><rect x="4" y="14" width="16" height="6" rx="1"/><path d="M8 7h.01M8 17h.01"/></svg>
+                            Java and distributed systems
+                        </h3>
+                        <p>Design, deploy, and evolve backend services and batch jobs.</p>
                         <ul class="skill-list" role="list">
                             <li>Java 8-25</li>
-                            <li>Spring Boot</li>
-                            <li>Hibernate/JPA</li>
+                            <li>Spring Boot 3–4</li>
                             <li>Spring Batch</li>
-                            <li>Spring Security</li>
-                            <li>Unit and Integration Testing</li>
-                            <li>Design Patterns</li>
-                        </ul>
-                    </div>
-                    <div class="skill-group">
-                        <h3>Databases</h3>
-                        <ul class="skill-list" role="list">
-                            <li>PostgreSQL</li>
-                            <li>Oracle</li>
-                            <li>MySQL</li>
-                            <li>MongoDB</li>
-                            <li>Redis</li>
-                        </ul>
-                    </div>
-                    <div class="skill-group">
-                        <h3>DevOps &amp; Cloud</h3>
-                        <ul class="skill-list" role="list">
+                            <li>Hibernate/JPA</li>
+                            <li>Maven</li>
+                            <li>RabbitMQ</li>
+                            <li>Kafka</li>
                             <li>Docker</li>
                             <li>Kubernetes</li>
                             <li>AWS</li>
@@ -253,70 +285,47 @@
                             <li>GitLab CI</li>
                             <li>Jenkins</li>
                         </ul>
-                    </div>
-                    <div class="skill-group">
-                        <h3>Tools &amp; Messaging</h3>
+                    </article>
+                    <article class="skill-group">
+                        <h3>
+                            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5-2 8-5 8-10V5l-8-3-8 3v7c0 5 3 8 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+                            Performance and reliability
+                        </h3>
+                        <p>Reduce repeated work through caching, coordinate scheduled jobs, and address security vulnerabilities.</p>
                         <ul class="skill-list" role="list">
-                            <li>RabbitMQ</li>
-                            <li>Kafka</li>
-                            <li>REST API</li>
-                            <li>gRPC</li>
-                            <li>Maven</li>
-                            <li>SonarQube</li>
+                            <li>Spring Cache</li>
+                            <li>Caffeine</li>
+                            <li>ShedLock</li>
+                            <li>Spring Security</li>
+                            <li>Veracode</li>
+                            <li>PostgreSQL</li>
+                            <li>Oracle</li>
+                            <li>MySQL</li>
+                            <li>MongoDB</li>
+                            <li>Redis</li>
                         </ul>
-                    </div>
+                    </article>
                 </div>
             </div>
         </section>
 
         <section class="portfolio-section contact-section" id="contact" aria-labelledby="contact-title">
-            <div class="container section-layout">
-                <h2 id="contact-title">Contact</h2>
-                <ul class="contact-list" role="list">
-                    <li>
-                        <a href="mailto:saadzimat430@gmail.com" class="contact-link">
-                            <span class="contact-label">Email</span>
-                            <span class="contact-detail">saadzimat430@gmail.com</span>
-                            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none">
-                                <path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://calendly.com/saadzimat430/discussion-with-sz" target="_blank" rel="noopener noreferrer" class="contact-link">
-                            <span class="contact-label">Calendly</span>
-                            <span class="contact-detail">Schedule a meeting</span>
-                            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none">
-                                <path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="tel:+33750707851" class="contact-link">
-                            <span class="contact-label">Phone</span>
-                            <span class="contact-detail">+33 750 707 851</span>
-                            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none">
-                                <path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://wa.me/33750707851" target="_blank" rel="noopener noreferrer" class="contact-link">
-                            <span class="contact-label">WhatsApp</span>
-                            <span class="contact-detail">Chat on WhatsApp</span>
-                            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none">
-                                <path d="M4 10h11m-4-4 4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </a>
-                    </li>
-                </ul>
+            <div class="container">
+                <h2 id="contact-title">Let’s talk about your project.</h2>
+                <div class="contact-actions">
+                    <a class="button contact-link button-primary" href="mailto:saadzimat430@gmail.com">Email me</a>
+                    <a class="button contact-link" href="https://calendly.com/saadzimat430/discussion-with-sz" target="_blank" rel="noopener noreferrer">Schedule a call</a>
+                    <a class="button contact-link" href="tel:+33750707851">Phone</a>
+                    <a class="button contact-link" href="https://wa.me/33750707851" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                </div>
             </div>
         </section>
     </main>
 
     <footer>
         <div class="container">
-            <p>&copy; 2026 Saad Zimat.</p>
+            <p>&copy; <span data-year>2026</span> Saad Zimat</p>
+            <a href="#about">Back to top</a>
         </div>
     </footer>
 </body>
